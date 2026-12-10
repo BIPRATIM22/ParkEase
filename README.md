@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Car Parking Management System
 
 A full-stack college project using **React + Vite** for the frontend, **Node.js + Express** for the backend, and **MySQL** for persistent storage.
@@ -74,3 +75,7 @@ The SQL schema inserts 20 demo slots. You can change these in `server/sql/schema
 ## Notes
 - Demo rate is ₹30 for the first hour and ₹20 for each additional started hour. Update `calculateFee()` in `server/src/utils/parking.js` to change the policy.
 - This is a college-project starter. Before real-world deployment, add authentication/roles, audit logs, HTTPS, rate limiting, and stronger operational monitoring.
+=======
+# ParkEase
+Car Parking Management System using React, Node.js and MySQL
+
