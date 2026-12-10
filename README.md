@@ -1,4 +1,4 @@
-<<<<<<< HEAD
+
 # Car Parking Management System
 
 A full-stack college project using **React + Vite** for the frontend, **Node.js + Express** for the backend, and **MySQL** for persistent storage.
